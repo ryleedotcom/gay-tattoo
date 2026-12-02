@@ -6,7 +6,9 @@
 body {
   font-family: 'Questrial', sans-serif;
   margin: 2em;
-  background: #F8F9FA;
+  background-image: url("assetts/dudes.png");
+  background-repeat: repeat;
+  background-size: 40%;
 }
 
 h1 {
@@ -21,6 +23,7 @@ h1 {
 h2 {
   color: #343A40;
   margin-top: 2em; 
+  background: #ADB5BD;
 }
 
 .question {
