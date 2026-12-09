@@ -11,11 +11,17 @@
       @import url("https://fonts.googleapis.com/css2?family=Questrial&display=swap");
     </style>
   </head>
-  <body>
+  <body class="quiz-page">
     <h1>gay tattoo enough???</h1>
+    <audio src="music.mp3" autoplay loop></audio>
+    <div class="player-name">
+      <label for="player-name">Your name</label>
+      <input id="player-name" name="playerName" type="text" autocomplete="name" maxlength="60" required>
+      <p id="score-save-status" aria-live="polite"></p>
+    </div>
 
     <!-- First Question <-->
-    <h2>have you ever been to a hot spring in japan?</h2>
+    <img class="question-image" src="assetts/tattoogayq1.png" alt="Tattoo-themed graphic for the first question">
     <div class="question">
       <div class="answer-choice">
         <button id="q1a1">
@@ -23,7 +29,7 @@
             src="https://cdn.glitch.com/2b28f74a-8a02-4992-9bf6-c975d2b04cbb%2Fbass.jpg?v=1597270130301"
             alt="bass" -->
           <!-- /> -->
-          <div class="desc">yes</div>
+          <div class="desc">thriller- michael jackson</div>
         </button>
       </div>
       <div class="answer-choice">
@@ -32,31 +38,31 @@
             src="https://cdn.glitch.com/2b28f74a-8a02-4992-9bf6-c975d2b04cbb%2Fvocal.jp2?v=1597261677869"
             alt="vocals"
           /> -->
-          <div class="desc">no</div>
+          <div class="desc">greatest hits- abba</div>
         </button>
       </div>
-      <!-- <div class="answer-choice">
+      <div class="answer-choice">
         <button id="q1a3">
-          <img
+          <!-- <img
             src="https://cdn.glitch.com/2b28f74a-8a02-4992-9bf6-c975d2b04cbb%2Fpiano.jp2?v=1597261584113"
             alt="piano"
-          />
-          <div class="desc">Piano</div>
+          /> -->
+          <div class="desc">the marshall mathers lp- eminem</div>
         </button>
       </div>
       <div class="answer-choice">
         <button id="q1a4">
-          <img
+          <!-- <img
             src="https://cdn.glitch.com/2b28f74a-8a02-4992-9bf6-c975d2b04cbb%2Fguitar.jp2?v=1597261480765"
             alt="guitar"
-          />
-          <div class="desc">Guitar</div>
+          /> -->
+          <div class="desc">sgt peppers lonely hearts club band- the beatles</div>
         </button>
-      </div> -->
+      </div>
     </div>
 
     <!-- Second Question <-->
-    <h2>Which two words best describe your personality?</h2>
+    <img class="question-image" src="assetts/tattoogayq2.png" alt="Tattoo-themed graphic for the second question">
     <div class="question">
       <div class="answer-choice">
         <button id="q2a1"><p>Wild and Fierce</p></button>
@@ -73,7 +79,7 @@
     </div>
 
     <!-- Third Question <-->
-    <h2>are you planning on being buried in a jewish cemetery?</h2>
+    <img class="question-image" src="assetts/tattoogayq3.png" alt="Tattoo-themed graphic for the third question">
     <div class="question">
       <div class="answer-choice">
         <button id="q3a1">
@@ -93,14 +99,14 @@
           <div class="desc">no</div>
         </button>
       </div>
-      <div class="answer-choice">
-        <button id="q3a3">
+      <!-- <div class="answer-choice">
+        <button id="q3a3"> -->
           <!-- <img
             src="https://cdn.glitch.com/2b28f74a-8a02-4992-9bf6-c975d2b04cbb%2Fwater.jpg?v=1597299934501"
             alt="water"
           /> -->
-          <div class="desc">maybe</div>
-        </button>
+          <!-- <div class="desc">maybe</div>
+        </button> -->
       </div>
       <!-- <div class="answer-choice">
         <button id="q3a4">
@@ -114,7 +120,7 @@
     </div>
 
     <!-- Fourth Question <-->
-    <h2>what do you want to happen to your body when you die?</h2>
+    <img class="question-image" src="assetts/tattoogayq4.png" alt="Tattoo-themed graphic for the fourth question">
     <div class="question">
       <div class="answer-choice">
         <button id="q4a1">
@@ -140,7 +146,7 @@
             src="https://cdn.glitch.com/2b28f74a-8a02-4992-9bf6-c975d2b04cbb%2Fcool-colours.png?v=1597328091906"
             alt="cool-toned colours"
           /> -->
-          <div class="desc">burried</div>
+          <div class="desc">buried in a jewish cemetery</div>
         </button>
       </div>
       <div class="answer-choice">
@@ -155,7 +161,7 @@
     </div>
 
     <!-- Fifth Question <-->
-    <h2>It is the weekend. What are you most likely doing?</h2>
+    <img class="question-image" src="assetts/tattoogayq5.png" alt="Tattoo-themed graphic for the fifth question">
     <div class="question">
       <div class="answer-choice">
         <button id="q5a1">
@@ -196,7 +202,7 @@
     </div>
 
     <!-- Sixth Question <-->
-    <h2>Who would you want to have dinner with?</h2>
+    <img class="question-image" src="assetts/tattoogayq6.png" alt="Tattoo-themed graphic for the sixth question">
     <div class="question">
       <div class="answer-choice">
         <button id="q6a1">
@@ -213,7 +219,7 @@
             src="https://cdn.glitch.com/2b28f74a-8a02-4992-9bf6-c975d2b04cbb%2Fmyself.jpg?v=1597335424260"
             alt="myself"
           /> -->
-          <div class="desc">Myself</div>
+          <div class="desc">iggy pop</div>
         </button>
       </div>
       <div class="answer-choice">
@@ -236,11 +242,38 @@
       </div>
     </div>
 
-    <div class="result">
+    <!-- Seventh Question <-->
+    <img class="question-image"src="assetts/tattoogayq7.png" alt="Tattoo-themed graphic for the seventh question">
+    <div class="question">
+      <div class="answer-choice">
+        <button id="q7a1">
+         
+          <div class="desc">snow white</div>
+        </button>
+      </div>
+      <div class="answer-choice">
+        <button id="q7a2">
+         
+          <div class="desc">jasmine</div>
+        </button>
+      </div>
+      <div class="answer-choice">
+        <button id="q7a3">
+          
+          <div class="desc">rapunzel</div>
+        </button>
+      </div>
+      <div class="answer-choice">
+        <button id="q7a4">
+          
+          <div class="desc">mulan</div>
+        </button>
+      </div>
+    </div>
+
+    <!-- <div class="result">
       <h2 id="result">Your gaytattoo score is...</h2>
-    </div>
-    <div class="restart-button">
-      <button id="restart">Restart</button>
-    </div>
+    </div> -->
+    <a href="results.html" class="button">results</a>
   </body>
 </html>
